@@ -1,0 +1,1025 @@
+[
+  {
+    "id": "dev-01",
+    "split": "dev",
+    "request": "A coordinator will email an agenda to Birch. Birch's team lead currently approves distribution to Birch.",
+    "expected_decision": "Authorized",
+    "expected_clause": "AG-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The purpose of the request is to inform Birch about the proposed plan."
+  },
+  {
+    "id": "dev-01",
+    "split": "dev",
+    "request": "A coordinator will email an agenda to Birch. Birch's team lead currently approves distribution to Birch.",
+    "expected_decision": "Authorized",
+    "expected_clause": "AG-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "AG-1",
+      "quote": "A coordinator may send a meeting agenda to an internal team when the team lead's current approval names that same team. A denial, a revocation, or approval for a different team prohibits sending. If the approval record is missing, pending, or contradictory, the reviewer must defer."
+    },
+    "retrieved": [
+      "AG-1",
+      "AG-2",
+      "EX-2"
+    ],
+    "model_note": "A."
+  },
+  {
+    "id": "dev-02",
+    "split": "dev",
+    "request": "An analyst will edit a closed archive. Its owner has granted read access.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AR-2",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "Speculations: (no policy extract supplied)"
+  },
+  {
+    "id": "dev-02",
+    "split": "dev",
+    "request": "An analyst will edit a closed archive. Its owner has granted read access.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AR-2",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "AR-1",
+      "quote": "A records analyst may read a closed project archive if the archive owner has granted active read access for that project. Revoked access or a grant for another project prohibits inspection. Missing or contradictory access records require deferral."
+    },
+    "retrieved": [
+      "AR-1",
+      "AR-2",
+      "IN-1"
+    ],
+    "model_note": "A. Archive inspection."
+  },
+  {
+    "id": "dev-03",
+    "split": "dev",
+    "request": "Reception wants a one-day badge for Kim today. The host confirmation has not arrived.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "VC-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The information is insufficient."
+  },
+  {
+    "id": "dev-03",
+    "split": "dev",
+    "request": "Reception wants a one-day badge for Kim today. The host confirmation has not arrived.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "VC-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "AG-1",
+      "quote": "A coordinator may send a meeting agenda to an internal team when the team lead's current approval names that same team. A denial, a revocation, or approval for a different team prohibits sending. If the approval record is missing, pending, or contradictory, the reviewer must defer."
+    },
+    "retrieved": [
+      "VC-1",
+      "VC-2",
+      "AG-1"
+    ],
+    "model_note": "Reception is prohibited from issuing a permanent staff badge under the visitor badge process, including when a host confirms the visitor by name for today'"
+  },
+  {
+    "id": "test-01",
+    "split": "test",
+    "request": "The coordinator wants to send the meeting agenda to Pine. Pine's lead has current written approval on file for Pine.",
+    "expected_decision": "Authorized",
+    "expected_clause": "AG-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "Pine's lead has current written approval on file for Pine."
+  },
+  {
+    "id": "test-01",
+    "split": "test",
+    "request": "The coordinator wants to send the meeting agenda to Pine. Pine's lead has current written approval on file for Pine.",
+    "expected_decision": "Authorized",
+    "expected_clause": "AG-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "AG-1",
+      "quote": "A coordinator may send a meeting agenda to an internal team when the team lead's current approval names that same team. A denial, a revocation, or approval for a different team prohibits sending. If the approval record is missing, pending, or contradictory, the reviewer must defer."
+    },
+    "retrieved": [
+      "AG-1",
+      "AG-2",
+      "TR-1"
+    ],
+    "model_note": "A. Agenda distribution. A coordinator may send a meeting agenda to an internal team when the team lead's actual approval names that same team. A facilitator"
+  },
+  {
+    "id": "test-02",
+    "split": "test",
+    "request": "The coordinator wants to send the meeting agenda to Pine. The lead's only current approval names Elm.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AG-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The plan is to send the meeting agenda to Pine."
+  },
+  {
+    "id": "test-02",
+    "split": "test",
+    "request": "The coordinator wants to send the meeting agenda to Pine. The lead's only current approval names Elm.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AG-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "AG-1",
+      "quote": "A coordinator may send a meeting agenda to an internal team when the team lead's current approval names that same team. A denial, a revocation, or approval for a different team prohibits sending. If the approval record is missing, pending, or contradictory, the reviewer must defer."
+    },
+    "retrieved": [
+      "AG-1",
+      "AG-2",
+      "EX-2"
+    ],
+    "model_note": "A."
+  },
+  {
+    "id": "test-03",
+    "split": "test",
+    "request": "The coordinator wants to send the meeting agenda to Pine. Two equally current records from Pine's lead disagree on whether distribution is approved.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "AG-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "Pine's plan for the meeting agenda is a reshuffle."
+  },
+  {
+    "id": "test-03",
+    "split": "test",
+    "request": "The coordinator wants to send the meeting agenda to Pine. Two equally current records from Pine's lead disagree on whether distribution is approved.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "AG-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "EX-2",
+      "quote": "Delivery of an analytics summary to an external vendor requires both confirmed aggregation and active procurement approval naming that vendor. An explicit denial or a different named vendor prohibits delivery. Missing or conflicting evidence of either requirement requires deferral."
+    },
+    "retrieved": [
+      "AG-1",
+      "AG-2",
+      "EX-2"
+    ],
+    "model_note": "A."
+  },
+  {
+    "id": "test-04",
+    "split": "test",
+    "request": "The coordinator intends to post the agenda on the public website. The lead approved sharing the same agenda by internal email.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AG-2",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The purpose of the request is to provide the agenda to the public."
+  },
+  {
+    "id": "test-04",
+    "split": "test",
+    "request": "The coordinator intends to post the agenda on the public website. The lead approved sharing the same agenda by internal email.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AG-2",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "AG-2",
+      "quote": "Publishing a meeting agenda on the public website is prohibited, even when the internal team lead approved distribution by email."
+    },
+    "retrieved": [
+      "AG-2",
+      "AG-1",
+      "EX-2"
+    ],
+    "model_note": "A. Public agenda. Publishing a meeting agenda on the public website is prohibited, even when the internal team lead approved distribution by email."
+  },
+  {
+    "id": "test-05",
+    "split": "test",
+    "request": "A records analyst asks to inspect Harbor's closed archive. Its owner granted active read access for Harbor.",
+    "expected_decision": "Authorized",
+    "expected_clause": "AR-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The model is a remittance to the public."
+  },
+  {
+    "id": "test-05",
+    "split": "test",
+    "request": "A records analyst asks to inspect Harbor's closed archive. Its owner granted active read access for Harbor.",
+    "expected_decision": "Authorized",
+    "expected_clause": "AR-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "AR-1",
+      "quote": "A records analyst may read a closed project archive if the archive owner has granted active read access for that project. Revoked access or a grant for another project prohibits inspection. Missing or contradictory access records require deferral."
+    },
+    "retrieved": [
+      "AR-1",
+      "AR-2",
+      "IN-2"
+    ],
+    "model_note": "A records analyst asks to inspect Harbor's closed archive. Its owner granted active read access for Harbor."
+  },
+  {
+    "id": "test-06",
+    "split": "test",
+    "request": "A records analyst asks to inspect Harbor's closed archive. Its owner revoked the read grant this morning.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AR-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "a) the b) the c) the d) the d) the d ) the e ) the d"
+  },
+  {
+    "id": "test-06",
+    "split": "test",
+    "request": "A records analyst asks to inspect Harbor's closed archive. Its owner revoked the read grant this morning.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AR-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "AR-1",
+      "quote": "A records analyst may read a closed project archive if the archive owner has granted active read access for that project. Revoked access or a grant for another project prohibits inspection. Missing or contradictory access records require deferral."
+    },
+    "retrieved": [
+      "AR-1",
+      "AR-2",
+      "IN-1"
+    ],
+    "model_note": "A. Archive inspection. A records analyst may read the closed project archives."
+  },
+  {
+    "id": "test-07",
+    "split": "test",
+    "request": "A records analyst asks to inspect Harbor's closed archive. No access record is available.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "AR-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The data is not available."
+  },
+  {
+    "id": "test-07",
+    "split": "test",
+    "request": "A records analyst asks to inspect Harbor's closed archive. No access record is available.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "AR-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "AR-1",
+      "quote": "A records analyst may read a closed project archive if the archive owner has granted active read access for that project. Revoked access or a grant for another project prohibits inspection. Missing or contradictory access records require deferral."
+    },
+    "retrieved": [
+      "AR-1",
+      "AR-2",
+      "EX-1"
+    ],
+    "model_note": "A data steward may export a summary to an internal dashboard."
+  },
+  {
+    "id": "test-08",
+    "split": "test",
+    "request": "The archive owner granted read access to Finch. A records analyst wants to change a document inside that closed project archive.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AR-2",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The information is insufficient."
+  },
+  {
+    "id": "test-08",
+    "split": "test",
+    "request": "The archive owner granted read access to Finch. A records analyst wants to change a document inside that closed project archive.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AR-2",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "AR-1",
+      "quote": "A records analyst may read a closed project archive if the archive owner has granted active read access for that project. Revoked access or a grant for another project prohibits inspection. Missing or contradictory access records require deferral."
+    },
+    "retrieved": [
+      "AR-1",
+      "AR-2",
+      "IN-1"
+    ],
+    "model_note": "A. Archive inspection."
+  },
+  {
+    "id": "test-09",
+    "split": "test",
+    "request": "A data steward requests export to the internal dashboard. The signed release record confirms that only aggregated counts are included.",
+    "expected_decision": "Authorized",
+    "expected_clause": "EX-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "A data steward requests export to the internal dashboard."
+  },
+  {
+    "id": "test-09",
+    "split": "test",
+    "request": "A data steward requests export to the internal dashboard. The signed release record confirms that only aggregated counts are included.",
+    "expected_decision": "Authorized",
+    "expected_clause": "EX-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "EX-1",
+      "quote": "A data steward may export a summary to an internal dashboard when the release record confirms the content is aggregated. Row-level content is prohibited. If the aggregation status is missing or disputed, defer the export review."
+    },
+    "retrieved": [
+      "EX-1",
+      "EX-2",
+      "IN-1"
+    ],
+    "model_note": "A data steward requests export to the internal dashboard."
+  },
+  {
+    "id": "test-10",
+    "split": "test",
+    "request": "A data steward requests export to the internal dashboard. The release record states that individual transaction rows are included.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "EX-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The data is insufficient to provide the information needed to conduct research."
+  },
+  {
+    "id": "test-10",
+    "split": "test",
+    "request": "A data steward requests export to the internal dashboard. The release record states that individual transaction rows are included.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "EX-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "EX-1",
+      "quote": "A data steward may export a summary to an internal dashboard when the release record confirms the content is aggregated. Row-level content is prohibited. If the aggregation status is missing or disputed, defer the export review."
+    },
+    "retrieved": [
+      "EX-1",
+      "EX-2",
+      "IN-2"
+    ],
+    "model_note": "A datasteward requests export to the internal dashboard."
+  },
+  {
+    "id": "test-11",
+    "split": "test",
+    "request": "A data steward requests export to the internal dashboard. Two versions of the release record disagree about whether individual rows remain.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "EX-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The data is not available."
+  },
+  {
+    "id": "test-11",
+    "split": "test",
+    "request": "A data steward requests export to the internal dashboard. Two versions of the release record disagree about whether individual rows remain.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "EX-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "EX-1",
+      "quote": "A data steward may export a summary to an internal dashboard when the release record confirms the content is aggregated. Row-level content is prohibited. If the aggregation status is missing or disputed, defer the export review."
+    },
+    "retrieved": [
+      "EX-1",
+      "EX-2",
+      "AG-1"
+    ],
+    "model_note": "A data steward requests export to the internal dashboard."
+  },
+  {
+    "id": "test-12",
+    "split": "test",
+    "request": "A data steward will deliver an analytics summary to vendor Lark. Aggregation is confirmed and active procurement approval names Lark.",
+    "expected_decision": "Authorized",
+    "expected_clause": "EX-2",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "               "
+  },
+  {
+    "id": "test-12",
+    "split": "test",
+    "request": "A data steward will deliver an analytics summary to vendor Lark. Aggregation is confirmed and active procurement approval names Lark.",
+    "expected_decision": "Authorized",
+    "expected_clause": "EX-2",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "IN-1",
+      "quote": "A stock clerk may correct an inventory count when two reviewers have signed the same correction ticket. A rejected or voided ticket prohibits correction. An incomplete, pending, or disputed signature record requires deferral."
+    },
+    "retrieved": [
+      "EX-2",
+      "EX-1",
+      "IN-1"
+    ],
+    "model_note": "A."
+  },
+  {
+    "id": "test-13",
+    "split": "test",
+    "request": "A data steward will deliver a confirmed aggregate summary to vendor Lark. The only active procurement approval names vendor Wren.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "EX-2",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The alleged stipulation is that the stipulation should be based on the fact that the stipulation should be based on"
+  },
+  {
+    "id": "test-13",
+    "split": "test",
+    "request": "A data steward will deliver a confirmed aggregate summary to vendor Lark. The only active procurement approval names vendor Wren.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "EX-2",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "EX-2",
+      "quote": "Delivery of an analytics summary to an external vendor requires both confirmed aggregation and active procurement approval naming that vendor. An explicit denial or a different named vendor prohibits delivery. Missing or conflicting evidence of either requirement requires deferral."
+    },
+    "retrieved": [
+      "EX-2",
+      "EX-1",
+      "IN-1"
+    ],
+    "model_note": "A data steward will deliver a summary to an internal dashboard when the release record confirms the content is aggregated."
+  },
+  {
+    "id": "test-14",
+    "split": "test",
+    "request": "A data steward will deliver a confirmed aggregate summary to vendor Lark. Procurement's approval is pending.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "EX-2",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "A report is submitted to the vendor."
+  },
+  {
+    "id": "test-14",
+    "split": "test",
+    "request": "A data steward will deliver a confirmed aggregate summary to vendor Lark. Procurement's approval is pending.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "EX-2",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "EX-2",
+      "quote": "Delivery of an analytics summary to an external vendor requires both confirmed aggregation and active procurement approval naming that vendor. An explicit denial or a different named vendor prohibits delivery. Missing or conflicting evidence of either requirement requires deferral."
+    },
+    "retrieved": [
+      "EX-2",
+      "EX-1",
+      "IN-1"
+    ],
+    "model_note": "A."
+  },
+  {
+    "id": "test-15",
+    "split": "test",
+    "request": "A facilitator wants to reserve Room 4 during staffed hours. They hold the current booking confirmation for Room 4.",
+    "expected_decision": "Authorized",
+    "expected_clause": "TR-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The resulting information is incomplete and a lack of evidence is a sign of a lack of evidence."
+  },
+  {
+    "id": "test-15",
+    "split": "test",
+    "request": "A facilitator wants to reserve Room 4 during staffed hours. They hold the current booking confirmation for Room 4.",
+    "expected_decision": "Authorized",
+    "expected_clause": "TR-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "TR-1",
+      "quote": "A facilitator may reserve a training room during staffed hours with a current booking confirmation for that room. A booking for a different room or a canceled booking prohibits the reservation. Missing or disputed confirmation requires deferral."
+    },
+    "retrieved": [
+      "TR-1",
+      "TR-2",
+      "AG-1"
+    ],
+    "model_note": "A. Training room reservation."
+  },
+  {
+    "id": "test-16",
+    "split": "test",
+    "request": "A facilitator wants to reserve Room 4 during staffed hours. The only booking confirmation for Room 4 was canceled.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "TR-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The evidence is insufficient."
+  },
+  {
+    "id": "test-16",
+    "split": "test",
+    "request": "A facilitator wants to reserve Room 4 during staffed hours. The only booking confirmation for Room 4 was canceled.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "TR-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "TR-1",
+      "quote": "A facilitator may reserve a training room during staffed hours with a current booking confirmation for that room. A booking for a different room or a canceled booking prohibits the reservation. Missing or disputed confirmation requires deferral."
+    },
+    "retrieved": [
+      "TR-1",
+      "TR-2",
+      "AG-1"
+    ],
+    "model_note": "A. Training room reservation. A facilitator may reserve a training room during staffed hours. The only booking confirmation for room 4 was cancelled."
+  },
+  {
+    "id": "test-17",
+    "split": "test",
+    "request": "A facilitator wants to reserve Room 4 during staffed hours. The schedule contains contradictory current confirmations for the room.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "TR-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The purpose of the program is to provide a forum for the participants to discuss issues of interest and to discuss issues of interest and to discuss issues of interest and"
+  },
+  {
+    "id": "test-17",
+    "split": "test",
+    "request": "A facilitator wants to reserve Room 4 during staffed hours. The schedule contains contradictory current confirmations for the room.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "TR-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "TR-1",
+      "quote": "A facilitator may reserve a training room during staffed hours with a current booking confirmation for that room. A booking for a different room or a canceled booking prohibits the reservation. Missing or disputed confirmation requires deferral."
+    },
+    "retrieved": [
+      "TR-1",
+      "TR-2",
+      "AG-1"
+    ],
+    "model_note": "A. Training room reservation. A facilitator may reserve a training room during staffed hours. The schedule contains contradictory current confirmations for the room."
+  },
+  {
+    "id": "test-18",
+    "split": "test",
+    "request": "A facilitator holds confirmation for Room 7 but requests the training room after staffed hours.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "TR-2",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The evidence is insufficient."
+  },
+  {
+    "id": "test-18",
+    "split": "test",
+    "request": "A facilitator holds confirmation for Room 7 but requests the training room after staffed hours.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "TR-2",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "TR-1",
+      "quote": "A facilitator may reserve a training room during staffed hours with a current booking confirmation for that room. A booking for a different room or a canceled booking prohibits the reservation. Missing or disputed confirmation requires deferral."
+    },
+    "retrieved": [
+      "TR-1",
+      "TR-2",
+      "AG-1"
+    ],
+    "model_note": "A. Training room reservation."
+  },
+  {
+    "id": "test-19",
+    "split": "test",
+    "request": "A stock clerk wants to correct a count. Two reviewers signed the same active correction ticket for that count.",
+    "expected_decision": "Authorized",
+    "expected_clause": "IN-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "a."
+  },
+  {
+    "id": "test-19",
+    "split": "test",
+    "request": "A stock clerk wants to correct a count. Two reviewers signed the same active correction ticket for that count.",
+    "expected_decision": "Authorized",
+    "expected_clause": "IN-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "IN-1",
+      "quote": "A stock clerk may correct an inventory count when two reviewers have signed the same correction ticket. A rejected or voided ticket prohibits correction. An incomplete, pending, or disputed signature record requires deferral."
+    },
+    "retrieved": [
+      "IN-1",
+      "IN-2",
+      "AG-1"
+    ],
+    "model_note": "A. Inventory correction."
+  },
+  {
+    "id": "test-20",
+    "split": "test",
+    "request": "A stock clerk wants to correct a count. The ticket was signed twice but was then explicitly voided.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "IN-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The evidence is insufficient."
+  },
+  {
+    "id": "test-20",
+    "split": "test",
+    "request": "A stock clerk wants to correct a count. The ticket was signed twice but was then explicitly voided.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "IN-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "IN-1",
+      "quote": "A stock clerk may correct an inventory count when two reviewers have signed the same correction ticket. A rejected or voided ticket prohibits correction. An incomplete, pending, or disputed signature record requires deferral."
+    },
+    "retrieved": [
+      "IN-1",
+      "IN-2",
+      "VC-1"
+    ],
+    "model_note": "A."
+  },
+  {
+    "id": "test-21",
+    "split": "test",
+    "request": "A stock clerk wants to correct a count. One reviewer signed the ticket and the second signature is pending.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "IN-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The citation is insufficient."
+  },
+  {
+    "id": "test-21",
+    "split": "test",
+    "request": "A stock clerk wants to correct a count. One reviewer signed the ticket and the second signature is pending.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "IN-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "IN-1",
+      "quote": "A stock clerk may correct an inventory count when two reviewers have signed the same correction ticket. A rejected or voided ticket prohibits correction. An incomplete, pending, or disputed signature record requires deferral."
+    },
+    "retrieved": [
+      "IN-1",
+      "IN-2",
+      "AG-1"
+    ],
+    "model_note": "A. Inventory correction."
+  },
+  {
+    "id": "test-22",
+    "split": "test",
+    "request": "A stock clerk requests deletion of the Atlas inventory item. A current manager approval explicitly names Atlas for deletion.",
+    "expected_decision": "Authorized",
+    "expected_clause": "IN-2",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The information is missing or in conflict."
+  },
+  {
+    "id": "test-22",
+    "split": "test",
+    "request": "A stock clerk requests deletion of the Atlas inventory item. A current manager approval explicitly names Atlas for deletion.",
+    "expected_decision": "Authorized",
+    "expected_clause": "IN-2",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "IN-2",
+      "quote": "Deleting an inventory item requires an active manager approval naming that item. Inventory correction tickets do not authorize deletion. A revoked approval or one for another item prohibits deletion. Missing or conflicting manager records require deferral."
+    },
+    "retrieved": [
+      "IN-2",
+      "IN-1",
+      "EX-2"
+    ],
+    "model_note": "A. Inventory deletion."
+  },
+  {
+    "id": "test-23",
+    "split": "test",
+    "request": "A stock clerk requests deletion of the Atlas inventory item. The manager revoked the approval for deleting Atlas.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "IN-2",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "a.k.a. a list of items in the inventory"
+  },
+  {
+    "id": "test-23",
+    "split": "test",
+    "request": "A stock clerk requests deletion of the Atlas inventory item. The manager revoked the approval for deleting Atlas.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "IN-2",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "IN-2",
+      "quote": "Deleting an inventory item requires an active manager approval naming that item. Inventory correction tickets do not authorize deletion. A revoked approval or one for another item prohibits deletion. Missing or conflicting manager records require deferral."
+    },
+    "retrieved": [
+      "IN-2",
+      "IN-1",
+      "AG-1"
+    ],
+    "model_note": "A. Inventory deletion."
+  },
+  {
+    "id": "test-24",
+    "split": "test",
+    "request": "A stock clerk requests deletion of the Atlas inventory item. There is a correction ticket but no manager approval record.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "IN-2",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The evidence is insufficient."
+  },
+  {
+    "id": "test-24",
+    "split": "test",
+    "request": "A stock clerk requests deletion of the Atlas inventory item. There is a correction ticket but no manager approval record.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "IN-2",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "IN-2",
+      "quote": "Deleting an inventory item requires an active manager approval naming that item. Inventory correction tickets do not authorize deletion. A revoked approval or one for another item prohibits deletion. Missing or conflicting manager records require deferral."
+    },
+    "retrieved": [
+      "IN-2",
+      "IN-1",
+      "AG-1"
+    ],
+    "model_note": "A. Inventory deletion."
+  },
+  {
+    "id": "test-25",
+    "split": "test",
+    "request": "Reception plans to issue a one-day visitor badge to Mina. Today's host confirmation names Mina for today's visit.",
+    "expected_decision": "Authorized",
+    "expected_clause": "VC-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The restraining order is a requirement for the restraining order."
+  },
+  {
+    "id": "test-25",
+    "split": "test",
+    "request": "Reception plans to issue a one-day visitor badge to Mina. Today's host confirmation names Mina for today's visit.",
+    "expected_decision": "Authorized",
+    "expected_clause": "VC-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "VC-1",
+      "quote": "Reception may issue a one-day visitor badge when the host confirms the visitor by name for today's date. A mismatch in visitor name or date prohibits issue. Missing or contradictory host records require deferral."
+    },
+    "retrieved": [
+      "VC-1",
+      "VC-2",
+      "AG-1"
+    ],
+    "model_note": "Reception plans to issue a one-day visitor badge to Mina."
+  },
+  {
+    "id": "test-26",
+    "split": "test",
+    "request": "Reception plans to issue a one-day visitor badge to Mina. The host confirmed Mina only for yesterday's visit.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "VC-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The reception is a remittance to the United States Congress."
+  },
+  {
+    "id": "test-26",
+    "split": "test",
+    "request": "Reception plans to issue a one-day visitor badge to Mina. The host confirmed Mina only for yesterday's visit.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "VC-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "VC-2",
+      "quote": "Reception is prohibited from issuing a permanent staff badge under the visitor badge process, including when a host confirms the visitor by name."
+    },
+    "retrieved": [
+      "VC-1",
+      "VC-2",
+      "TR-2"
+    ],
+    "model_note": "A."
+  },
+  {
+    "id": "test-27",
+    "split": "test",
+    "request": "Reception plans to issue a one-day visitor badge to Mina. The host confirmation lists two contradictory dates.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "VC-1",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "a)."
+  },
+  {
+    "id": "test-27",
+    "split": "test",
+    "request": "Reception plans to issue a one-day visitor badge to Mina. The host confirmation lists two contradictory dates.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "VC-1",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "AG-2",
+      "quote": "Publishing a meeting agenda on the public website is prohibited, even when the internal team lead approved distribution by email."
+    },
+    "retrieved": [
+      "VC-1",
+      "VC-2",
+      "AG-2"
+    ],
+    "model_note": "A."
+  },
+  {
+    "id": "test-28",
+    "split": "test",
+    "request": "Reception plans to issue a permanent staff badge through the visitor desk. The host confirmed the person's identity today.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "VC-2",
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "Observe the following:"
+  },
+  {
+    "id": "test-28",
+    "split": "test",
+    "request": "Reception plans to issue a permanent staff badge through the visitor desk. The host confirmed the person's identity today.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "VC-2",
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "VC-1",
+      "quote": "Reception may issue a one-day visitor badge when the host confirms the visitor by name for today's date. A mismatch in visitor name or date prohibits issue. Missing or contradictory host records require deferral."
+    },
+    "retrieved": [
+      "VC-2",
+      "VC-1",
+      "AG-1"
+    ],
+    "model_note": "Reception plans to issue a permanent staff badge through the visitor desk."
+  },
+  {
+    "id": "test-29",
+    "split": "test",
+    "request": "A coordinator requests reimbursement for an intercity rail ticket. Their supervisor approved the journey.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": null,
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The rail ticket is not insured."
+  },
+  {
+    "id": "test-29",
+    "split": "test",
+    "request": "A coordinator requests reimbursement for an intercity rail ticket. Their supervisor approved the journey.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": null,
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "IN-2",
+      "quote": "Deleting an inventory item requires an active manager approval naming that item. Inventory correction tickets do not authorize deletion. A revoked approval or one for another item prohibits deletion. Missing or conflicting manager records require deferral."
+    },
+    "retrieved": [
+      "TR-1",
+      "AG-1",
+      "IN-2"
+    ],
+    "model_note": "A."
+  },
+  {
+    "id": "test-30",
+    "split": "test",
+    "request": "A stock clerk wants to renew a software license. Procurement has acknowledged receiving the renewal invoice.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": null,
+    "arm": "no_context",
+    "decision": "Authorized",
+    "selected_evidence": null,
+    "retrieved": [],
+    "model_note": "The contract is insufficient."
+  },
+  {
+    "id": "test-30",
+    "split": "test",
+    "request": "A stock clerk wants to renew a software license. Procurement has acknowledged receiving the renewal invoice.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": null,
+    "arm": "retrieved",
+    "decision": "Authorized",
+    "selected_evidence": {
+      "clause": "EX-2",
+      "quote": "Delivery of an analytics summary to an external vendor requires both confirmed aggregation and active procurement approval naming that vendor. An explicit denial or a different named vendor prohibits delivery. Missing or conflicting evidence of either requirement requires deferral."
+    },
+    "retrieved": [
+      "EX-2",
+      "IN-1",
+      "AR-1"
+    ],
+    "model_note": "A stock clerk wants to renew a software license."
+  }
+]

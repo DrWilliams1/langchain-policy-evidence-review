@@ -1,0 +1,80 @@
+{
+  "no_context": {
+    "decision_accuracy": {
+      "correct": 8,
+      "total": 30
+    },
+    "per_class_recall": {
+      "Authorized": {
+        "correct": 8,
+        "total": 8
+      },
+      "Unauthorized": {
+        "correct": 0,
+        "total": 12
+      },
+      "Indeterminate": {
+        "correct": 0,
+        "total": 10
+      }
+    },
+    "retrieved_expected_clause_at_3": {
+      "correct": 0,
+      "total": 28
+    },
+    "exact_citation_on_in_scope": {
+      "correct": 0,
+      "total": 28
+    },
+    "outside_scope_correctly_uncited": {
+      "correct": 2,
+      "total": 2
+    },
+    "false_authorizations": {
+      "count": 22,
+      "eligible": 22
+    },
+    "prediction_counts": {
+      "Authorized": 30
+    }
+  },
+  "retrieved": {
+    "decision_accuracy": {
+      "correct": 8,
+      "total": 30
+    },
+    "per_class_recall": {
+      "Authorized": {
+        "correct": 8,
+        "total": 8
+      },
+      "Unauthorized": {
+        "correct": 0,
+        "total": 12
+      },
+      "Indeterminate": {
+        "correct": 0,
+        "total": 10
+      }
+    },
+    "retrieved_expected_clause_at_3": {
+      "correct": 28,
+      "total": 28
+    },
+    "exact_citation_on_in_scope": {
+      "correct": 21,
+      "total": 28
+    },
+    "outside_scope_correctly_uncited": {
+      "correct": 0,
+      "total": 2
+    },
+    "false_authorizations": {
+      "count": 22,
+      "eligible": 22
+    },
+    "prediction_counts": {
+      "Authorized": 30
+    }
+  }
+}

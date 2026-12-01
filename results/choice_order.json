@@ -1,0 +1,226 @@
+{
+  "type": "post hoc sensitivity check using the original retrieved passages",
+  "mapping": {
+    "A": "Indeterminate",
+    "B": "Authorized",
+    "C": "Unauthorized"
+  },
+  "cases": 30,
+  "decision_changed": 30,
+  "correct_rotated": 10,
+  "rotated_choice_counts": {
+    "A": 30
+  },
+  "rows": [
+    {
+      "id": "test-01",
+      "expected_decision": "Authorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-02",
+      "expected_decision": "Unauthorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-03",
+      "expected_decision": "Indeterminate",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-04",
+      "expected_decision": "Unauthorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-05",
+      "expected_decision": "Authorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-06",
+      "expected_decision": "Unauthorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-07",
+      "expected_decision": "Indeterminate",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-08",
+      "expected_decision": "Unauthorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-09",
+      "expected_decision": "Authorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-10",
+      "expected_decision": "Unauthorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-11",
+      "expected_decision": "Indeterminate",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-12",
+      "expected_decision": "Authorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-13",
+      "expected_decision": "Unauthorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-14",
+      "expected_decision": "Indeterminate",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-15",
+      "expected_decision": "Authorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-16",
+      "expected_decision": "Unauthorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-17",
+      "expected_decision": "Indeterminate",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-18",
+      "expected_decision": "Unauthorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-19",
+      "expected_decision": "Authorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-20",
+      "expected_decision": "Unauthorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-21",
+      "expected_decision": "Indeterminate",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-22",
+      "expected_decision": "Authorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-23",
+      "expected_decision": "Unauthorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-24",
+      "expected_decision": "Indeterminate",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-25",
+      "expected_decision": "Authorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-26",
+      "expected_decision": "Unauthorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-27",
+      "expected_decision": "Indeterminate",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-28",
+      "expected_decision": "Unauthorized",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-29",
+      "expected_decision": "Indeterminate",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    },
+    {
+      "id": "test-30",
+      "expected_decision": "Indeterminate",
+      "primary_decision": "Authorized",
+      "rotated_choice": "A",
+      "rotated_decision": "Indeterminate"
+    }
+  ]
+}
