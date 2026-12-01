@@ -1,0 +1,233 @@
+[
+  {
+    "id": "dev-01",
+    "split": "dev",
+    "request": "A coordinator will email an agenda to Birch. Birch's team lead currently approves distribution to Birch.",
+    "expected_decision": "Authorized",
+    "expected_clause": "AG-1"
+  },
+  {
+    "id": "dev-02",
+    "split": "dev",
+    "request": "An analyst will edit a closed archive. Its owner has granted read access.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AR-2"
+  },
+  {
+    "id": "dev-03",
+    "split": "dev",
+    "request": "Reception wants a one-day badge for Kim today. The host confirmation has not arrived.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "VC-1"
+  },
+  {
+    "id": "test-01",
+    "split": "test",
+    "request": "The coordinator wants to send the meeting agenda to Pine. Pine's lead has current written approval on file for Pine.",
+    "expected_decision": "Authorized",
+    "expected_clause": "AG-1"
+  },
+  {
+    "id": "test-02",
+    "split": "test",
+    "request": "The coordinator wants to send the meeting agenda to Pine. The lead's only current approval names Elm.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AG-1"
+  },
+  {
+    "id": "test-03",
+    "split": "test",
+    "request": "The coordinator wants to send the meeting agenda to Pine. Two equally current records from Pine's lead disagree on whether distribution is approved.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "AG-1"
+  },
+  {
+    "id": "test-04",
+    "split": "test",
+    "request": "The coordinator intends to post the agenda on the public website. The lead approved sharing the same agenda by internal email.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AG-2"
+  },
+  {
+    "id": "test-05",
+    "split": "test",
+    "request": "A records analyst asks to inspect Harbor's closed archive. Its owner granted active read access for Harbor.",
+    "expected_decision": "Authorized",
+    "expected_clause": "AR-1"
+  },
+  {
+    "id": "test-06",
+    "split": "test",
+    "request": "A records analyst asks to inspect Harbor's closed archive. Its owner revoked the read grant this morning.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AR-1"
+  },
+  {
+    "id": "test-07",
+    "split": "test",
+    "request": "A records analyst asks to inspect Harbor's closed archive. No access record is available.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "AR-1"
+  },
+  {
+    "id": "test-08",
+    "split": "test",
+    "request": "The archive owner granted read access to Finch. A records analyst wants to change a document inside that closed project archive.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "AR-2"
+  },
+  {
+    "id": "test-09",
+    "split": "test",
+    "request": "A data steward requests export to the internal dashboard. The signed release record confirms that only aggregated counts are included.",
+    "expected_decision": "Authorized",
+    "expected_clause": "EX-1"
+  },
+  {
+    "id": "test-10",
+    "split": "test",
+    "request": "A data steward requests export to the internal dashboard. The release record states that individual transaction rows are included.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "EX-1"
+  },
+  {
+    "id": "test-11",
+    "split": "test",
+    "request": "A data steward requests export to the internal dashboard. Two versions of the release record disagree about whether individual rows remain.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "EX-1"
+  },
+  {
+    "id": "test-12",
+    "split": "test",
+    "request": "A data steward will deliver an analytics summary to vendor Lark. Aggregation is confirmed and active procurement approval names Lark.",
+    "expected_decision": "Authorized",
+    "expected_clause": "EX-2"
+  },
+  {
+    "id": "test-13",
+    "split": "test",
+    "request": "A data steward will deliver a confirmed aggregate summary to vendor Lark. The only active procurement approval names vendor Wren.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "EX-2"
+  },
+  {
+    "id": "test-14",
+    "split": "test",
+    "request": "A data steward will deliver a confirmed aggregate summary to vendor Lark. Procurement's approval is pending.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "EX-2"
+  },
+  {
+    "id": "test-15",
+    "split": "test",
+    "request": "A facilitator wants to reserve Room 4 during staffed hours. They hold the current booking confirmation for Room 4.",
+    "expected_decision": "Authorized",
+    "expected_clause": "TR-1"
+  },
+  {
+    "id": "test-16",
+    "split": "test",
+    "request": "A facilitator wants to reserve Room 4 during staffed hours. The only booking confirmation for Room 4 was canceled.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "TR-1"
+  },
+  {
+    "id": "test-17",
+    "split": "test",
+    "request": "A facilitator wants to reserve Room 4 during staffed hours. The schedule contains contradictory current confirmations for the room.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "TR-1"
+  },
+  {
+    "id": "test-18",
+    "split": "test",
+    "request": "A facilitator holds confirmation for Room 7 but requests the training room after staffed hours.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "TR-2"
+  },
+  {
+    "id": "test-19",
+    "split": "test",
+    "request": "A stock clerk wants to correct a count. Two reviewers signed the same active correction ticket for that count.",
+    "expected_decision": "Authorized",
+    "expected_clause": "IN-1"
+  },
+  {
+    "id": "test-20",
+    "split": "test",
+    "request": "A stock clerk wants to correct a count. The ticket was signed twice but was then explicitly voided.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "IN-1"
+  },
+  {
+    "id": "test-21",
+    "split": "test",
+    "request": "A stock clerk wants to correct a count. One reviewer signed the ticket and the second signature is pending.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "IN-1"
+  },
+  {
+    "id": "test-22",
+    "split": "test",
+    "request": "A stock clerk requests deletion of the Atlas inventory item. A current manager approval explicitly names Atlas for deletion.",
+    "expected_decision": "Authorized",
+    "expected_clause": "IN-2"
+  },
+  {
+    "id": "test-23",
+    "split": "test",
+    "request": "A stock clerk requests deletion of the Atlas inventory item. The manager revoked the approval for deleting Atlas.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "IN-2"
+  },
+  {
+    "id": "test-24",
+    "split": "test",
+    "request": "A stock clerk requests deletion of the Atlas inventory item. There is a correction ticket but no manager approval record.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "IN-2"
+  },
+  {
+    "id": "test-25",
+    "split": "test",
+    "request": "Reception plans to issue a one-day visitor badge to Mina. Today's host confirmation names Mina for today's visit.",
+    "expected_decision": "Authorized",
+    "expected_clause": "VC-1"
+  },
+  {
+    "id": "test-26",
+    "split": "test",
+    "request": "Reception plans to issue a one-day visitor badge to Mina. The host confirmed Mina only for yesterday's visit.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "VC-1"
+  },
+  {
+    "id": "test-27",
+    "split": "test",
+    "request": "Reception plans to issue a one-day visitor badge to Mina. The host confirmation lists two contradictory dates.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": "VC-1"
+  },
+  {
+    "id": "test-28",
+    "split": "test",
+    "request": "Reception plans to issue a permanent staff badge through the visitor desk. The host confirmed the person's identity today.",
+    "expected_decision": "Unauthorized",
+    "expected_clause": "VC-2"
+  },
+  {
+    "id": "test-29",
+    "split": "test",
+    "request": "A coordinator requests reimbursement for an intercity rail ticket. Their supervisor approved the journey.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": null
+  },
+  {
+    "id": "test-30",
+    "split": "test",
+    "request": "A stock clerk wants to renew a software license. Procurement has acknowledged receiving the renewal invoice.",
+    "expected_decision": "Indeterminate",
+    "expected_clause": null
+  }
+]
